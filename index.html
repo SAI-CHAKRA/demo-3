@@ -1,0 +1,850 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AP EAPCET 2026 Question Papers - JEE Speed Challenge preview</title>
+<meta name="claude:search" content="A design preview of a JEE exam blog page with a JEE Speed Challenge card (3 questions in 90 seconds) in the right sidebar. After a 3, 2, 1 countdown, students race a timer through 3 quick questions with no right or wrong shown. Registered students go straight to a result with buttons to view each answer and solution; guests get a register popup. An orange free test button appears throughout. Sample content; refreshing starts over.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<style>
+/* ======================= PAGE MOCK-UP (stand-in for the real site) ======================= */
+*{box-sizing:border-box}
+body{margin:0;font-family:"Montserrat",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#1e293b;background:#fff;font-size:14px;line-height:1.6}
+a{color:#0b72c4;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+
+/* top bar */
+.top{background:#155e6e;color:#fff;font-size:12.5px;font-weight:700}
+.top .wrap{display:flex;align-items:center;gap:4px;height:38px}
+.top nav{display:flex;height:100%}
+.top nav a{display:flex;align-items:center;padding:0 14px;color:#fff}
+.top nav a.on{background:#1f7f93}
+.top nav a.adda{color:#facc15;font-weight:600}
+.top .r{margin-left:auto;display:flex;gap:8px;align-items:center}
+.search{display:flex;align-items:center;gap:6px;width:190px;padding:5px 10px;border-radius:4px;background:#1f7383;color:#b5d4db;font-weight:500;font-size:12px}
+.tbtn{padding:4px 9px;border-radius:4px;font-size:11.5px;color:#fff;background:#0b80d0}
+.tbtn.wa{background:#16a34a}
+
+/* main nav */
+.mainnav{border-bottom:1px solid #e5e7eb;background:#fff}
+.mainnav .wrap{display:flex;align-items:center;gap:18px;height:52px}
+.logo{font-size:24px;font-weight:500;letter-spacing:.06em;color:#1e6fb8}
+.logo b{font-weight:800;color:#0e7490}
+.chip{padding:4px 10px;border-radius:999px;font-size:11.5px;font-weight:700;color:#fff;background:#0e9fb3}
+.menu{display:flex;gap:16px;font-size:12.5px;font-weight:600;color:#334155}
+.menu span::after{content:" ▾";font-size:9px;color:#94a3b8}
+.mainnav .r{margin-left:auto;display:flex;gap:12px;align-items:center}
+.dot{width:26px;height:26px;border-radius:50%;background:#e2e8f0;display:grid;place-items:center;font-size:13px}
+.strip{background:#e0f2fe;text-align:center;padding:7px;font-size:13px;font-weight:700}
+.strip a{text-decoration:underline}
+
+/* hero */
+.hero{background:#f1f5f9;padding:26px 0 30px}
+.crumb{font-size:11.5px;color:#64748b}
+.hero h1{margin:10px 0 8px;font-size:30px;line-height:1.25;font-weight:700;color:#0f172a}
+.meta{display:flex;flex-wrap:wrap;gap:14px;font-size:12.5px;color:#475569}
+.meta a{color:#0b72c4}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.btns span{padding:7px 12px;border-radius:5px;font-size:11.5px;font-weight:700;color:#fff;background:#0b80d0}
+.btns .g{background:#16a34a}.btns .t{background:#14b8a6}
+
+/* layout */
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:28px;padding:26px 20px 60px}
+@media (max-width:900px){.layout{grid-template-columns:minmax(0,1fr)}.menu,.top .r .search{display:none}}
+
+/* article */
+.updates{padding:16px 18px;border-radius:6px;background:#e8f4fa}
+.updates h3{margin:0 0 8px;font-size:18px;font-weight:700}
+.updates p{margin:0 0 8px;font-size:13px}
+.feed{display:flex;align-items:center;gap:12px;margin:16px 0;padding:12px 16px;border:1px solid #e2e8f0;border-left:4px solid #0e7490;border-radius:8px;font-weight:600}
+.feed .r{margin-left:auto;display:flex;gap:10px}
+.feed .r span{padding:7px 12px;border:1px solid #cbd5e1;border-radius:6px;font-size:12.5px;font-weight:600;background:#f8fafc}
+.banner{position:relative;overflow:hidden;padding:34px 30px 30px;border-radius:10px;background:linear-gradient(135deg,#e0f2fe,#bae6fd 60%,#7dd3fc);text-align:center}
+.banner .bl{position:absolute;top:14px;left:18px;font-size:20px;letter-spacing:.08em;color:#1e6fb8}
+.banner h2{margin:22px 0 0;font-size:56px;line-height:1;font-weight:900;font-style:italic;color:#0f172a}
+.banner .yr{display:inline-block;margin:10px 0;padding:2px 30px;border-radius:12px;font-size:52px;font-weight:900;color:#1e3a8a;background:#facc15}
+.banner .qp{font-size:44px;font-weight:800;color:#172554;line-height:1.1}
+.banner .dl{display:inline-block;margin-top:18px;padding:12px 30px;border-radius:12px;font-size:24px;font-weight:800;color:#fff;background:#dc2626}
+.toc{display:flex;justify-content:space-between;margin:12px 0 18px}
+.toc span{padding:6px 12px;border-radius:5px;font-size:12px;font-weight:700;background:#f1f5f9}
+.toc span.d{color:#fff;background:#0b80d0}
+.article h2{margin:22px 0 8px;font-size:22px;line-height:1.3;font-weight:700;color:#0f172a}
+.article p,.article li{font-size:13.5px;color:#334155}
+
+/* sidebar */
+.side{display:grid;gap:20px;align-content:start}
+.ad{padding:18px;border-radius:8px;text-align:center;color:#fff;background:linear-gradient(160deg,#1e3a8a,#0f172a)}
+.ad .t{font-size:24px;font-weight:900;letter-spacing:.02em}
+.ad .s{display:inline-block;margin:6px 0 10px;padding:4px 12px;border-radius:4px;font-weight:800;color:#0f172a;background:#fff}
+.ad .f{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;font-size:10.5px}
+.ad .f span{padding:3px 8px;border-radius:999px;background:rgba(255,255,255,.14)}
+.ad .p{margin-top:12px;font-size:13px}
+.ad .p b{display:block;font-size:30px;line-height:1.1;color:#facc15}
+.ad .e{display:inline-block;margin-top:8px;padding:6px 16px;border-radius:5px;font-size:12px;font-weight:800;background:#dc2626}
+.blogs h3{margin:0 0 10px;font-size:18px;font-weight:700}
+.blog{display:flex;gap:10px;align-items:center;padding:8px;margin-bottom:8px;border:1px solid #e2e8f0;border-radius:6px}
+.blog i{flex:none;display:grid;place-items:center;width:56px;height:44px;border-radius:4px;font-style:normal;font-size:8.5px;font-weight:800;line-height:1.15;text-align:center;color:#0f172a;background:#fde68a}
+.blog:nth-child(3) i{background:#bfdbfe}.blog:nth-child(4) i{background:#bbf7d0}.blog:nth-child(5) i{background:#fecaca}
+.blog small{display:inline-block;padding:0 5px;border-radius:3px;font-size:9.5px;font-weight:700;color:#0369a1;background:#e0f2fe}
+.blog p{margin:2px 0 0;font-size:11.5px;font-weight:600;line-height:1.35}
+
+/* preview controls */
+.pv{position:fixed;right:16px;bottom:16px;z-index:50;display:flex;align-items:center;gap:8px;padding:8px 10px;border-radius:999px;font-size:12px;color:#fff;background:#0f172a;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.pv b{padding:0 6px;font-weight:700}
+.pv button{font:inherit;font-size:12px;padding:5px 10px;border:0;border-radius:999px;color:#fff;background:#334155;cursor:pointer}
+.pv button[aria-pressed="true"]{background:#0b80d0}
+
+/* ======================= 30-SECOND CHALLENGE WIDGET ======================= */
+.dt-card,.dt-modal{
+  --dt-blue:#0b80d0; --dt-blue-dark:#096db1; --dt-link:#0b72c4; --dt-blue-bg:#e0f2fe;
+  --dt-ok:#059669; --dt-ok-bg:#d1fae5; --dt-bad:#dc2626; --dt-bad-bg:#fee2e2;
+  --dt-warn:#b45309; --dt-warn-bg:#fef3c7;
+  --dt-ink:#0f172a; --dt-text:#1e293b; --dt-muted:#64748b; --dt-line:#e2e8f0;
+  --dt-ease:cubic-bezier(.4,0,.2,1);
+  font-family:inherit; color:var(--dt-ink);
+}
+.dt-card{position:relative;overflow:hidden;width:100%;max-width:420px;padding:20px;background:#fff;
+  border:1px solid var(--dt-line);border-radius:14px;box-shadow:0 1px 3px rgba(15,23,42,.04)}
+.dt-card *,.dt-modal *{box-sizing:border-box}
+.dt-card [hidden],.dt-modal[hidden],.dt-modal [hidden]{display:none!important}
+
+/* Header + timer */
+.dt-head{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:16px}
+.dt-qnum{font-size:12.5px;font-weight:700;color:var(--dt-muted)}
+.dt-card.is-playing .dt-progress{display:none}
+.dt-timer{flex:none;display:inline-flex;align-items:center;gap:4px;padding:4px 8px;border-radius:999px;font-size:12.5px;font-weight:800;
+  font-variant-numeric:tabular-nums;color:#0c4a6e;background:var(--dt-blue-bg);transition:background .2s,color .2s}
+.dt-timer svg{width:13px;height:13px}
+.dt-timer.is-warn{color:var(--dt-warn);background:var(--dt-warn-bg)}
+.dt-timer.is-danger{color:var(--dt-bad);background:var(--dt-bad-bg);animation:dt-beat 1s ease-in-out infinite}
+.dt-left{font-size:10.5px;font-weight:600;opacity:.85}
+.dt-steps{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:4px;margin:-6px 0 14px}
+.dt-steps i{height:4px;border-radius:999px;background:#e2e8f0;transition:background .25s}
+.dt-steps i.is-now{background:#9cc9e8}
+.dt-steps i.is-done{background:var(--dt-blue)}
+
+/* Slider */
+.dt-viewport{overflow:hidden;transition:height .45s var(--dt-ease)}
+.dt-track{display:flex;align-items:flex-start;transition:transform .45s var(--dt-ease)}
+.dt-pane{flex:0 0 100%;min-width:0;opacity:0;transition:opacity .35s ease}
+.dt-pane.is-active{opacity:1}
+[data-focus]:focus{outline:none}
+
+/* Intro (hook) */
+.dt-hook{text-align:center}
+.dt-watch{position:relative;width:80px;height:88px;margin:12px auto 0;transform-origin:50% 58%;animation:dt-tick 3s ease-in-out infinite}
+.dt-watch svg{width:100%;height:100%;fill:var(--dt-blue)}
+.dt-watch .face{fill:#e8f4fa;stroke:var(--dt-blue);stroke-width:7}
+.dt-watch b{position:absolute;inset:12px 0 0;display:grid;place-content:center;justify-items:center;font-size:24px;font-weight:800;line-height:1;color:var(--dt-blue)}
+.dt-watch small{margin-top:2px;font-size:10px;font-weight:700;color:var(--dt-muted)}
+.dt-card .dt-hook-title{margin:0;font-size:17px;font-weight:700;line-height:1.3;color:var(--dt-ink);text-transform:none;letter-spacing:normal}
+.dt-hook-sub{margin:3px 0 0;font-size:13px;color:var(--dt-muted)}
+.dt-hook-foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:7px 14px;margin-top:14px;padding-top:12px;border-top:1px solid var(--dt-line);font-size:12px;color:var(--dt-muted)}
+.dt-hook-foot b{font-weight:700;color:var(--dt-ink)}
+.dt-foot-cta{display:inline-flex;align-items:center;gap:5px;padding:5px 11px;border:1px solid #bae6fd;border-radius:999px;
+  font-weight:700;color:var(--dt-link);background:#fff;text-decoration:none;transition:background .15s,border-color .15s}
+.dt-foot-cta:hover{border-color:var(--dt-blue);background:#f0f9ff}
+.dt-att{display:inline-flex;align-items:center;gap:7px}
+.dt-live{flex:none;width:8px;height:8px;border-radius:50%;background:#16a34a;box-shadow:0 0 0 3px #dcfce7}
+.dt-btn{display:block;width:100%;margin-top:16px;padding:12px;border:0;border-radius:8px;text-align:center;text-decoration:none;cursor:pointer;
+  font:inherit;font-size:14px;font-weight:700;color:#fff;background:var(--dt-blue);transition:background .15s}
+.dt-btn:hover{background:var(--dt-blue-dark)}
+.dt-btn svg{width:15px;height:15px;margin-right:4px;vertical-align:-2px}
+
+/* 3, 2, 1 countdown */
+.dt-viewport{position:relative}
+.dt-count{position:absolute;inset:0;z-index:3;display:grid;place-content:center;justify-items:center;gap:8px;background:#fff;animation:dt-fade .2s ease}
+.dt-count-ring{position:relative;width:96px;height:96px}
+.dt-count-ring svg{width:100%;height:100%;transform:rotate(-90deg)}
+.dt-count-ring circle{fill:none;stroke-width:6}
+.dt-count-ring .bg{stroke:#e8f4fa}
+.dt-count-ring .fg{stroke:var(--dt-blue);stroke-linecap:round;stroke-dasharray:264;stroke-dashoffset:0}
+.dt-count-ring .fg.is-run{animation:dt-drain .8s linear forwards}
+.dt-count-n{position:absolute;inset:0;display:grid;place-items:center;font-size:42px;font-weight:800;color:var(--dt-blue);font-variant-numeric:tabular-nums}
+.dt-count-n.is-pop{animation:dt-num .8s ease-out forwards}
+.dt-count.is-go .dt-count-n{font-size:30px;color:var(--dt-ok)}
+.dt-count.is-go .fg{stroke:var(--dt-ok)}
+.dt-count p{margin:0;font-size:13px;font-weight:600;color:var(--dt-muted)}
+
+/* Question panes */
+.dt-progress{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;font-size:12px;font-weight:700;color:var(--dt-muted)}
+.dt-card .dt-q{margin:0 0 16px;font-size:13.5px;font-weight:600;line-height:1.6;color:var(--dt-text)}
+.dt-options{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.dt-opt{display:flex;align-items:center;gap:9px;min-height:42px;padding:8px 10px;text-align:left;font:inherit;font-size:14px;
+  color:var(--dt-text);background:#fff;cursor:pointer;border:1px solid var(--dt-line);border-radius:8px;transition:border-color .15s,background .15s}
+.dt-opt:hover:not(:disabled){border-color:var(--dt-blue);background:#f0f9ff}
+.dt-opt:disabled{cursor:default}
+.dt-key{flex:none;display:grid;place-items:center;width:22px;height:22px;border-radius:50%;font-size:11px;font-weight:600;
+  color:var(--dt-muted);border:1px solid #94a3b8;background:#fff}
+.dt-val{min-width:0;overflow-wrap:anywhere}
+.dt-opt.is-picked{border-color:var(--dt-blue);background:var(--dt-blue-bg)}
+.dt-opt.is-picked .dt-key{border-color:var(--dt-blue);color:#fff;background:var(--dt-blue)}
+.dt-note{margin:12px 0 0;font-size:11.5px;text-align:center;color:var(--dt-muted)}
+
+/* End pane */
+.dt-end{text-align:center}
+.dt-end-ic{display:grid;place-items:center;width:54px;height:54px;margin:0 auto 10px;border-radius:50%;color:var(--dt-ok);background:var(--dt-ok-bg)}
+.dt-end-ic.is-late{color:var(--dt-warn);background:var(--dt-warn-bg)}
+.dt-end-ic svg{width:26px;height:26px}
+.dt-card .dt-end-title{margin:0;font-size:18px;font-weight:800;line-height:1.3;color:var(--dt-ink);text-transform:none;letter-spacing:normal}
+.dt-end-sub{margin:6px 0 0;font-size:13px;color:#334155}
+.dt-teaser{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:14px}
+.dt-teaser div{padding:10px 4px;border:1px solid var(--dt-line);border-radius:8px;background:#f8fafc}
+.dt-teaser b{display:block;font-size:18px;font-weight:800;color:#94a3b8;filter:blur(3px);user-select:none}
+.dt-teaser span{font-size:11px;font-weight:600;color:var(--dt-muted)}
+
+/* Daily Target button: plain blue (main) or outlined (secondary), no effects */
+.dt-cta-note{margin:16px 0 0;font-size:12.5px;font-weight:600;text-align:center;color:var(--dt-muted)}
+.dt-cta-note + .dt-btn{margin-top:6px}
+.dt-btn-2{border:1.5px solid var(--dt-blue);color:var(--dt-blue);background:#fff}
+.dt-btn-2:hover{background:#f0f9ff}
+
+/* Shared button effects: light sweep + nudging arrow */
+.dt-start{position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;gap:8px;
+  animation:dt-ping 2.2s ease-out infinite;transition:background .15s,transform .15s}
+.dt-start:hover{transform:translateY(-1px)}
+.dt-start::after{content:"";position:absolute;top:0;left:-50%;width:35%;height:100%;pointer-events:none;
+  background:linear-gradient(100deg,transparent,rgba(255,255,255,.38),transparent);transform:skewX(-20deg);animation:dt-shine 3.2s ease-in-out infinite}
+.dt-arrow{display:inline-block;animation:dt-nudge 1.2s ease-in-out infinite}
+
+/* Result pane */
+.dt-card .dt-res-title{margin:0;font-size:17px;font-weight:800;color:var(--dt-ink);text-transform:none;letter-spacing:normal}
+.dt-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}
+.dt-stat{padding:10px 4px;border:1px solid var(--dt-line);border-radius:10px;text-align:center}
+.dt-stat b{display:block;font-size:20px;font-weight:800;line-height:1.2}
+.dt-stat span{font-size:11px;font-weight:600;color:var(--dt-muted)}
+.dt-stat.is-main{border-color:#bae6fd;background:#f0f9ff}.dt-stat.is-main b{color:var(--dt-blue)}
+.dt-rank{margin-top:12px;padding:12px;border-radius:8px;background:#e8f4fa}
+.dt-rank p{margin:0;font-size:13px;color:var(--dt-text)}
+.dt-rank b{color:var(--dt-blue)}
+.dt-meter{height:6px;margin-top:8px;border-radius:999px;background:#cfe6f2;overflow:hidden}
+.dt-meter i{display:block;height:100%;width:0;border-radius:inherit;background:var(--dt-blue);transition:width 1s var(--dt-ease) .2s}
+.dt-block-title{margin:16px 0 8px;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--dt-muted)}
+.dt-qlinks{display:grid;gap:8px}
+.dt-qlink{display:flex;align-items:center;gap:10px;width:100%;padding:11px 12px;border:1px solid var(--dt-line);border-radius:10px;
+  text-align:left;font:inherit;font-size:13.5px;font-weight:600;color:var(--dt-text);background:#fff;cursor:pointer;transition:border-color .15s,background .15s}
+.dt-qlink:hover{border-color:var(--dt-blue);background:#f0f9ff}
+.dt-qlink span{flex:1}
+.dt-qlink svg{flex:none;width:16px;height:16px;color:var(--dt-muted)}
+.dt-mark{flex:none;display:grid;place-items:center;width:22px;height:22px;border-radius:50%;font-style:normal;font-size:12px;font-weight:800;color:#fff;background:#94a3b8}
+.dt-mark.ok{background:var(--dt-ok)}.dt-mark.bad{background:var(--dt-bad)}
+
+/* Question slide after submitting (registered students) */
+.dt-opt.is-correct{border-color:#34d399;background:var(--dt-ok-bg)}
+.dt-opt.is-correct .dt-key{border-color:var(--dt-ok);color:var(--dt-ok);background:transparent}
+.dt-opt.is-wrong{border-color:#f87171;background:var(--dt-bad-bg)}
+.dt-opt.is-wrong .dt-key{border-color:var(--dt-bad);color:var(--dt-bad);background:transparent}
+.dt-pane.is-review .dt-opt:not(.is-correct):not(.is-wrong){color:var(--dt-muted)}
+.dt-review{margin-top:14px}
+.dt-verdict{margin:0;font-size:13.5px;font-weight:700}
+.dt-verdict.ok{color:var(--dt-ok)}.dt-verdict.bad{color:var(--dt-bad)}
+.dt-sol-toggle{display:inline-flex;align-items:center;gap:4px;margin-top:10px;padding:0;border:0;background:none;cursor:pointer;
+  font:inherit;font-size:13.5px;font-weight:700;color:var(--dt-link)}
+.dt-sol-toggle:hover{text-decoration:underline}
+.dt-sol-toggle svg{width:15px;height:15px;transition:transform .2s}
+.dt-sol-toggle[aria-expanded="true"] svg{transform:rotate(180deg)}
+.dt-sol{animation:dt-in .25s ease;margin-top:8px;padding:10px 12px;border-radius:8px;background:#f8fafc;font-size:13px;line-height:1.65;color:#334155}
+.dt-back{display:flex;align-items:center;gap:6px;margin:8px auto 0;padding:4px 8px;border:0;border-radius:6px;background:none;
+  cursor:pointer;font:inherit;font-size:13px;font-weight:600;color:var(--dt-muted)}
+.dt-back:hover{color:var(--dt-ink)}
+
+/* Register popup */
+.dt-modal{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;padding:16px;background:rgba(15,23,42,.55);animation:dt-fade .2s ease}
+.dt-dialog{position:relative;width:100%;max-width:360px;padding:28px 22px 20px;border-radius:16px;text-align:center;background:#fff;
+  box-shadow:0 24px 60px rgba(15,23,42,.25);animation:dt-pop .25s var(--dt-ease)}
+.dt-close{position:absolute;top:10px;right:10px;display:grid;place-items:center;width:32px;height:32px;padding:0;border:0;border-radius:50%;
+  cursor:pointer;color:var(--dt-muted);background:#f1f5f9}
+.dt-close:hover{color:var(--dt-ink);background:#e2e8f0}
+.dt-close svg{width:16px;height:16px}
+.dt-lock-ic{display:grid;place-items:center;width:52px;height:52px;margin:0 auto 12px;border-radius:50%;color:var(--dt-blue);background:var(--dt-blue-bg)}
+.dt-lock-ic svg{width:24px;height:24px}
+.dt-modal .dt-modal-title{margin:0;font-size:18px;font-weight:700;line-height:1.35;color:var(--dt-ink)}
+.dt-modal-text{margin:8px 0 0;font-size:13.5px;line-height:1.6;color:#334155}
+.dt-modal-list{display:grid;gap:6px;margin:14px 0 0;padding:0;list-style:none;text-align:left;font-size:13px;color:var(--dt-text)}
+.dt-modal-list li{display:flex;align-items:center;gap:8px;padding:8px 10px;border-radius:8px;background:#f8fafc}
+.dt-modal-list li::before{content:"✓";display:grid;place-items:center;flex:none;width:18px;height:18px;border-radius:50%;font-size:11px;font-weight:800;color:#fff;background:var(--dt-ok)}
+.dt-modal-login{margin:12px 0 0;font-size:13px;color:var(--dt-muted)}
+.dt-modal-login a{font-weight:700;color:var(--dt-link);text-decoration:none}
+
+.dt-opt:focus-visible,.dt-btn:focus-visible,.dt-foot-cta:focus-visible,.dt-sol-toggle:focus-visible,.dt-back:focus-visible,.dt-close:focus-visible,
+.dt-qlink:focus-visible,.dt-modal-login a:focus-visible{outline:3px solid #fbbf24;outline-offset:2px}
+
+/* Motion */
+@keyframes dt-ping{0%{box-shadow:0 0 0 0 rgba(11,128,208,.45)}70%,100%{box-shadow:0 0 0 10px rgba(11,128,208,0)}}
+@keyframes dt-shine{0%,55%{left:-50%}100%{left:130%}}
+@keyframes dt-nudge{0%,100%{transform:translateX(0)}50%{transform:translateX(4px)}}
+@keyframes dt-tick{0%,78%,100%{transform:rotate(0)}82%{transform:rotate(-8deg)}87%{transform:rotate(7deg)}92%{transform:rotate(-4deg)}96%{transform:rotate(2deg)}}
+@keyframes dt-drain{to{stroke-dashoffset:264}}
+@keyframes dt-num{0%{opacity:0;transform:scale(1.6)}25%{opacity:1;transform:scale(1)}80%{opacity:1;transform:scale(1)}100%{opacity:0;transform:scale(.85)}}
+@keyframes dt-beat{50%{transform:scale(1.08)}}
+@keyframes dt-in{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+@keyframes dt-fade{from{opacity:0}to{opacity:1}}
+@keyframes dt-pop{from{opacity:0;transform:translateY(10px) scale(.97)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.dt-card *,.dt-modal,.dt-modal *{animation:none!important;transition:none!important}}
+
+</style>
+</head>
+<body>
+
+<div class="top"><div class="wrap">
+  <nav><a>CAT &amp; OMETs</a><a class="on">JEE</a><a>JEE Foundation</a><a>IPMAT</a><a>GMAT</a><a class="adda">Adda</a></nav>
+  <div class="r"><span class="search">⌕ Search courses, exams</span><span class="tbtn">⇩ PDF</span><span class="tbtn wa">WhatsApp</span></div>
+</div></div>
+
+<div class="mainnav"><div class="wrap">
+  <span class="logo">crack<b>u</b></span>
+  <span class="chip">JEE PYQs by Chapter</span>
+  <div class="menu"><span>Courses</span><span>Practice</span><span>Mock Tests</span><span>Previous Papers</span><span>Exams</span><span>NCERT</span><span>More</span></div>
+  <div class="r"><span class="dot">🔔</span><span class="dot">👤</span></div>
+</div></div>
+<div class="strip"><a href="#">Join JEE Prep Group</a></div>
+
+<div class="hero"><div class="wrap">
+  <div class="crumb">Home › JEE Exam Updates › AP EAPCET 2026 Question Papers PDF and Exam Analysis</div>
+  <h1>AP EAPCET 2026 Question Papers PDF and Exam Analysis</h1>
+  <div class="meta"><a>Author</a><span>👁 32</span><span>📅 Dec 15, 2026</span><a>Share</a></div>
+  <div class="btns"><span>⇩ Formula PDF</span><span>⇩ Syllabus PDF</span><span class="g">Join WhatsApp Group</span><span>Join Telegram Group</span><span class="t">Edit</span><span>Admin</span></div>
+</div></div>
+
+<div class="wrap layout">
+  <main class="article">
+    <div class="updates">
+      <h3>Latest Updates:</h3>
+      <p><b>December 16, 2026:</b> Check the best books for TG EAPCET 2027 preparation, with subject-wise book lists and guidance on choosing study material. <a href="#">Read More</a></p>
+      <p><b>December 15, 2026:</b> A look at the highest, average and median placement packages at MNNIT Allahabad, branch by branch. <a href="#">Read More</a></p>
+    </div>
+    <div class="feed">🔔 Get exam updates in your Google feed <div class="r"><span>Preferred Source</span><span>Google Discover</span></div></div>
+
+    <div class="banner">
+      <span class="bl">cracku</span>
+      <h2>AP EAPCET</h2>
+      <div class="yr">2026</div>
+      <div class="qp">Question Papers</div>
+      <span class="dl">⇩ Download PDF</span>
+    </div>
+    <div class="toc"><span>☰ Table of Content</span><span class="d">⇩ Download PDF</span></div>
+
+    <h2>AP EAPCET 2026 Question Papers PDF</h2>
+    <p>AP EAPCET is the state-level entrance exam for engineering, agriculture and pharmacy courses in Andhra Pradesh. The engineering paper is a computer-based test in Mathematics, Physics and Chemistry, with one mark for each correct answer and no negative marking.</p>
+    <p>Question papers vary from shift to shift, so practising papers from several sessions helps students understand the pattern and the difficulty level. Students preparing for 2027 can use the <a href="#">AP EAPCET previous year question papers</a> to practise and to attempt past papers as online mock tests.</p>
+    <h2>How to Download AP EAPCET 2026 Engineering Question Paper PDF</h2>
+    <p>Students can download the question papers and practise offline, or attempt each paper online in an exam-like interface.</p>
+    <ol><li>Visit the <a href="#">AP EAPCET Previous Papers</a> page.</li><li>Find the required exam date and shift.</li><li>Click Download PDF, or Start Test to attempt it online.</li></ol>
+  </main>
+
+  <aside class="side">
+    <!-- ================= WIDGET MARKUP (copy from here) ================= -->
+    <section class="dt-card" id="dt-card" aria-labelledby="dt-title">
+      <header class="dt-head" data-dt="head" hidden>
+        <span class="dt-qnum" data-dt="qnum" hidden>Question 1 of 3</span>
+        <span class="dt-timer" data-dt="timer" role="timer" aria-label="Time left" hidden>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2 2M9 2h6"/></svg>
+          <b data-dt="time">1:30</b><span class="dt-left">left</span>
+        </span>
+      </header>
+      <div class="dt-steps" data-dt="steps" hidden aria-hidden="true"></div>
+
+      <div class="dt-viewport" data-dt="viewport">
+        <div class="dt-track" data-dt="track">
+
+          <!-- Pane 0: the hook -->
+          <div class="dt-pane dt-hook" data-dt="intro">
+            <h4 class="dt-hook-title" id="dt-title" data-dt="hook-title" data-focus tabindex="-1">3 questions in 90 seconds</h4>
+            <p class="dt-hook-sub" data-dt="hook-sub">Can you beat the clock?</p>
+            <div class="dt-watch" aria-hidden="true">
+              <svg viewBox="0 0 100 110"><rect x="40" y="2" width="20" height="10" rx="3"/><rect x="46" y="10" width="8" height="8"/>
+                <rect x="80" y="20" width="12" height="7" rx="2.5" transform="rotate(45 86 23)"/><circle class="face" cx="50" cy="62" r="42"/></svg>
+              <b><span data-dt="watch-sec">90</span><small>sec</small></b>
+            </div>
+            <button type="button" class="dt-btn dt-start" data-dt="start"><span data-dt="start-label">Start Challenge</span><span class="dt-arrow" aria-hidden="true">→</span></button>
+            <div class="dt-hook-foot">
+              <span class="dt-att"><span class="dt-live" aria-hidden="true"></span><span><b data-dt="attempts">1,248</b> attempts</span></span>
+              <a class="dt-foot-cta" data-cta="daily_target" data-place="intro" href="#">Free Test<span aria-hidden="true">→</span></a>
+            </div>
+          </div>
+
+          <!-- Question panes, the end pane and the result pane are added here by the script -->
+        </div>
+
+        <!-- 3, 2, 1 countdown (shown over the first slide after Start) -->
+        <div class="dt-count" data-dt="count" hidden aria-live="assertive">
+          <div class="dt-count-ring">
+            <svg viewBox="0 0 100 100" aria-hidden="true"><circle class="bg" cx="50" cy="50" r="42"/><circle class="fg" data-dt="count-arc" cx="50" cy="50" r="42"/></svg>
+            <span class="dt-count-n" data-dt="count-n">3</span>
+          </div>
+          <p data-dt="count-msg">90 seconds for all 3 questions</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Register popup (guests only) -->
+    <div class="dt-modal" id="dt-modal" hidden>
+      <div class="dt-dialog" role="dialog" aria-modal="true" aria-labelledby="dt-modal-title">
+        <button type="button" class="dt-close" data-dt-close aria-label="Close">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+        <div class="dt-lock-ic" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+        </div>
+        <h3 class="dt-modal-title" id="dt-modal-title">Register to see your result</h3>
+        <p class="dt-modal-text" data-dt-modal-text>Create a free account to unlock your score.</p>
+        <ul class="dt-modal-list">
+          <li>Your score and time</li>
+          <li>Your rank among aspirants</li>
+          <li>Answers with step-by-step solutions</li>
+        </ul>
+        <a class="dt-btn" data-dt-register data-cta="register" href="#">Register for free</a>
+        <p class="dt-modal-login">Already registered? <a data-dt-login data-cta="login" href="#">Log in</a></p>
+      </div>
+    </div>
+    <!-- ================= /WIDGET MARKUP ================= -->
+
+    <div class="ad">
+      <div style="text-align:right;font-size:11px;letter-spacing:.08em;opacity:.8">cracku</div>
+      <div class="t">JEE MAINS</div>
+      <div class="s">Question Bank + Mocks</div>
+      <div class="f"><span>10,700+ PYQs</span><span>5 JEE Mains Mocks</span><span>Chapter-wise PYQs</span></div>
+      <div class="p">At Just <b>₹499/-</b></div>
+      <span class="e">Enroll Now</span>
+    </div>
+
+    <div class="blogs">
+      <h3>Recent Blogs</h3>
+      <div class="blog"><i>Best Books TG EAPCET</i><div><small>JEE</small><p>Best Books for TG EAPCET 2027: Physics, Chemistry &amp; Maths</p></div></div>
+      <div class="blog"><i>MNNIT Placements</i><div><small>JEE</small><p>MNNIT Allahabad Placements 2026: Highest &amp; Average…</p></div></div>
+      <div class="blog"><i>AP EAPCET 2026</i><div><small>JEE</small><p>AP EAPCET 2026 Question Papers PDF and Exam Analysis</p></div></div>
+      <div class="blog"><i>RMS CET Cutoff</i><div><small>JEE</small><p>RMS CET 2026 Expected Cutoff for Class 6 and Class 9</p></div></div>
+      <a href="#">Read More Blogs</a>
+    </div>
+  </aside>
+</div>
+
+<!-- PREVIEW CONTROLS (not part of the site) -->
+<div class="pv"><b>Design preview · sample content</b><button type="button" data-preview-login="0">Guest</button><button type="button" data-preview-login="1">Logged in</button><button type="button" id="dt-reset">Reset</button></div>
+
+<script>
+/* =====================================================================
+   CONFIG - everything you may want to change is here.
+   ===================================================================== */
+window.DT_CONFIG = {
+  exam: "JEE",
+  durationSec: 90,
+  attempts: 1248,                // SAMPLE - total attempts, from your backend
+
+  hook: {
+    title: "3 questions in 90 seconds",
+    sub: "Can you beat the clock?",
+    button: "Start Challenge"
+  },
+
+  /* SAMPLE QUESTIONS - replace with real ones. Keep them quick: 3 questions in 90 seconds. */
+  questions: [
+    { id: "c30-q1", subject: "Maths", topic: "Quadratic Equations",
+      text: "If \\(\\alpha,\\beta\\) are the roots of \\(x^2-5x+6=0\\), then \\(\\alpha^2+\\beta^2=\\)?",
+      options: [{ key: "A", html: "13" }, { key: "B", html: "11" }, { key: "C", html: "25" }, { key: "D", html: "19" }],
+      answer: "A",
+      solution: "\\(\\alpha+\\beta=5,\\ \\alpha\\beta=6\\Rightarrow\\alpha^2+\\beta^2=(\\alpha+\\beta)^2-2\\alpha\\beta=25-12=13\\)." },
+    { id: "c30-q2", subject: "Chemistry", topic: "Mole Concept",
+      text: "Number of moles in 11 g of \\(\\text{CO}_2\\)? (Molar mass = 44 g/mol)",
+      options: [{ key: "A", html: "0.5" }, { key: "B", html: "0.25" }, { key: "C", html: "1" }, { key: "D", html: "2.5" }],
+      answer: "B",
+      solution: "Moles \\(=\\dfrac{11}{44}=0.25\\)." },
+    { id: "c30-q3", subject: "Physics", topic: "Current Electricity",
+      text: "6 Ω and 3 Ω resistors are connected in parallel. Equivalent resistance?",
+      options: [{ key: "A", html: "9 Ω" }, { key: "B", html: "4.5 Ω" }, { key: "C", html: "2 Ω" }, { key: "D", html: "1.5 Ω" }],
+      answer: "C",
+      solution: "\\(\\dfrac{1}{R}=\\dfrac{1}{6}+\\dfrac{1}{3}=\\dfrac{1}{2}\\Rightarrow R=2\\ \\Omega\\)." }
+  ],
+
+  /* SAMPLE rank: % of aspirants beaten for 0,1,2,3 correct, plus up to speedBonus more for finishing fast. */
+  rankByScore: [6, 31, 58, 84],
+  speedBonus: 12,
+
+  /* LOGIN CHECK - replace with your real check, e.g.  return !!window.CRACKU_USER;
+     In this preview it follows the Guest / Logged in switch. */
+  isLoggedIn: function () { return location.hash === "#logged-in"; },
+
+  dailyTargetUrl: "https://cracku.in/jee-daily-target",
+  registerUrl: "https://cracku.in/register?ref=dt_speed",      // PLACEHOLDER
+  loginUrl:    "https://cracku.in/login?ref=dt_speed",         // PLACEHOLDER
+
+  placement: "sidebar_top",
+  transport: "gtm",              // "gtm" -> window.dataLayer.push | "gtag" -> gtag('event')
+  endpoint: null,                // optional: your own logging endpoint via sendBeacon
+  debug: true                    // false on production
+};
+
+/* ===================================================================== */
+(function () {
+  const CFG = window.DT_CONFIG, QS = CFG.questions || [];
+  const card = document.getElementById("dt-card");
+  const modal = document.getElementById("dt-modal");
+  if (!card || !QS.length) return;
+
+  const q$ = (root, k) => root.querySelector('[data-dt="' + k + '"]');
+  const $ = (k) => q$(card, k);
+  const DUR = (CFG.durationSec || 30) * 1000;
+  const loggedIn = typeof CFG.isLoggedIn === "function" ? !!CFG.isLoggedIn() : !!CFG.isLoggedIn;
+  const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const fmt = (ms) => { const s = Math.max(0, Math.ceil(ms / 1000)); return Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0"); };
+
+  /* ---------- tracking ---------- */
+  function track(event, extra) {
+    const p = Object.assign({ dt_exam: CFG.exam, dt_widget: "speed_challenge", dt_placement: CFG.placement, logged_in: loggedIn,
+      device: window.innerWidth < 768 ? "mobile" : "desktop", page_path: location.pathname }, extra || {});
+    if (CFG.transport === "gtag" && typeof window.gtag === "function") window.gtag("event", event, p);
+    else (window.dataLayer = window.dataLayer || []).push(Object.assign({ event: event }, p));
+    if (CFG.endpoint && navigator.sendBeacon) navigator.sendBeacon(CFG.endpoint, JSON.stringify(Object.assign({ event: event, ts: Date.now() }, p)));
+    if (CFG.debug) console.log("[DT]", event, p);
+  }
+
+  /* ---------- static text ---------- */
+  card.querySelectorAll("[data-dt-exam]").forEach((el) => { el.textContent = CFG.exam || ""; });
+  const H = CFG.hook || {};
+  if (H.title) $("hook-title").textContent = H.title;
+  if (H.sub) $("hook-sub").textContent = H.sub;
+  if (H.button) $("start-label").textContent = H.button;
+  $("watch-sec").textContent = CFG.durationSec || 30;
+  if (CFG.attempts != null) $("attempts").textContent = Number(CFG.attempts).toLocaleString("en-IN");
+  else $("attempts").closest(".dt-att").hidden = true;
+  card.querySelectorAll('[data-cta="daily_target"]').forEach((a) => { a.href = CFG.dailyTargetUrl; });
+  modal.querySelector("[data-dt-register]").href = CFG.registerUrl;
+  modal.querySelector("[data-dt-login]").href = CFG.loginUrl;
+
+  /* ---------- slider ---------- */
+  const viewport = $("viewport"), trackEl = $("track");
+  const panes = [$("intro")];
+  let idx = 0;
+  const ro = "ResizeObserver" in window ? new ResizeObserver(fitHeight) : null;
+  if (ro) ro.observe(panes[0]); else window.addEventListener("resize", fitHeight);
+
+  function fitHeight() { if (panes[idx]) viewport.style.height = panes[idx].offsetHeight + "px"; }
+  function typeset(el) {
+    if (window.renderMathInElement) window.renderMathInElement(el, { delimiters: [{ left: "\\(", right: "\\)", display: false }], throwOnError: false });
+    else if (window.MathJax && window.MathJax.typesetPromise) window.MathJax.typesetPromise([el]).then(fitHeight);
+  }
+  function addPane(el) {
+    el.classList.add("dt-pane");
+    el.setAttribute("inert", ""); el.setAttribute("aria-hidden", "true");
+    trackEl.appendChild(el); panes.push(el);
+    if (ro) ro.observe(el);
+    typeset(el);
+    return panes.length - 1;
+  }
+  function go(i, focus) {
+    idx = i;
+    trackEl.style.transform = "translateX(" + (-idx * 100) + "%)";
+    panes.forEach((el, n) => {
+      const on = n === idx;
+      el.classList.toggle("is-active", on);
+      el.toggleAttribute("inert", !on);
+      el.setAttribute("aria-hidden", String(!on));
+    });
+    const qi = qEls.indexOf(panes[idx]);
+    if (qi >= 0) $("qnum").textContent = "Question " + (qi + 1) + " of " + QS.length;
+    fitHeight();
+    if (focus) { const t = panes[idx].querySelector("[data-focus]"); if (t) { try { t.focus({ preventScroll: true }); } catch (e) { t.focus(); } } }
+  }
+
+  /* ---------- question panes (no right/wrong shown) ---------- */
+  const qEls = [];
+  QS.forEach((q, n) => {
+    const el = document.createElement("div");
+    el.innerHTML =
+      '<div class="dt-progress"><span>Question ' + (n + 1) + ' of ' + QS.length + '</span></div>' +
+      '<p class="dt-q" data-dt="question" data-focus tabindex="-1"></p>' +
+      '<div class="dt-options" role="group" aria-label="Answer options" data-dt="options"></div>' +
+      '<p class="dt-note">Answers are revealed at the end</p>';
+    q$(el, "question").innerHTML = q.text;            // content comes from your own CMS
+    const wrap = q$(el, "options");
+    q.options.forEach((o) => {
+      const b = document.createElement("button");
+      b.type = "button"; b.className = "dt-opt"; b.dataset.key = o.key;
+      b.setAttribute("aria-label", "Option " + o.key);
+      b.innerHTML = '<span class="dt-key">' + o.key + '</span><span class="dt-val">' + o.html + '</span>';
+      b.addEventListener("click", () => choose(n, o.key, b));
+      wrap.appendChild(b);
+    });
+    qEls.push(el);
+    addPane(el);
+  });
+
+  /* ---------- the challenge ---------- */
+  const answers = [];            // answers[n] = { key, ms }
+  let startAt = 0, lastAt = 0, ticker = null, ended = false, endInfo = null;
+  const timerEl = $("timer"), timeEl = $("time"), stepsEl = $("steps");
+  const allText = (CFG.durationSec || 30) + " seconds for all " + QS.length + " questions";
+  timerEl.setAttribute("aria-label", "Time left for all " + QS.length + " questions");
+  stepsEl.innerHTML = QS.map(() => "<i></i>").join("");   // one segment per question (progress, not time)
+  function paintSteps(current) {
+    stepsEl.querySelectorAll("i").forEach((s, i) => {
+      s.classList.toggle("is-done", !!answers[i]);
+      s.classList.toggle("is-now", i === current && !answers[i]);
+    });
+  }
+  $("count-msg").textContent = allText;
+
+  /* Start -> 3, 2, 1, Go! -> first question (the timer starts after "Go!") */
+  let counting = false;
+  $("start").addEventListener("click", () => {
+    if (counting || startAt) return;
+    counting = true;
+    track("dt_challenge_start");
+    const ov = $("count"), num = $("count-n"), arc = $("count-arc"), msg = $("count-msg");
+    const steps = ["3", "2", "1", "Go!"];
+    let s = 0;
+    ov.hidden = false;
+    (function step() {
+      const label = steps[s], isGo = label === "Go!";
+      num.textContent = label;
+      msg.textContent = allText;
+      ov.classList.toggle("is-go", isGo);
+      num.classList.remove("is-pop"); arc.classList.remove("is-run");
+      void num.offsetWidth;                                  // restart the CSS animations
+      num.classList.add("is-pop");
+      if (!isGo) arc.classList.add("is-run");
+      s++;
+      setTimeout(s < steps.length ? step : begin, isGo ? 500 : 800);
+    })();
+  });
+
+  function begin() {
+    $("count").hidden = true;
+    startAt = lastAt = performance.now();
+    card.classList.add("is-playing");
+    $("head").hidden = false; $("qnum").hidden = false;    // header only during play: question number + timer
+    timerEl.hidden = false; stepsEl.hidden = false;
+    paintSteps(0);
+    paintTimer(DUR);
+    ticker = setInterval(tick, 100);
+    go(1, true);
+    track("dt_challenge_timer_start");
+  }
+
+  function tick() {
+    const left = DUR - (performance.now() - startAt);
+    paintTimer(left);
+    if (left <= 0) finish("time_up");
+  }
+  function paintTimer(left) {
+    timeEl.textContent = fmt(left);
+    const warn = left <= 10000 && left > 5000, danger = left <= 5000;
+    timerEl.classList.toggle("is-warn", warn); timerEl.classList.toggle("is-danger", danger);
+  }
+
+  function choose(n, key, btn) {
+    if (ended || answers[n]) return;
+    const now = performance.now();
+    answers[n] = { key: key, ms: now - lastAt };
+    lastAt = now;
+    btn.classList.add("is-picked");
+    paintSteps(n + 1);
+    qEls[n].querySelectorAll(".dt-opt").forEach((b) => { b.disabled = true; });
+    track("dt_challenge_answer", { q_index: n + 1, question_id: QS[n].id, selected: key, time_ms: Math.round(answers[n].ms) });
+    setTimeout(() => {
+      if (ended) return;
+      if (n + 1 < QS.length) go(n + 2, true);              // +1 for the intro pane
+      else finish("completed");
+    }, 300);
+  }
+
+  function finish(reason) {
+    if (ended) return;
+    ended = true; clearInterval(ticker);
+    const usedMs = Math.min(DUR, performance.now() - startAt);
+    const answered = answers.filter(Boolean).length;
+    const score = QS.filter((q, i) => answers[i] && answers[i].key === q.answer).length;
+    endInfo = { reason: reason, usedSec: Math.max(1, Math.round(usedMs / 1000)), answered: answered, score: score };
+    card.classList.remove("is-playing");
+    $("head").hidden = true; stepsEl.hidden = true;        // after the end: no header; time is shown once, in the result
+    qEls.forEach((el) => el.querySelectorAll(".dt-opt").forEach((b) => { b.disabled = true; }));
+    track("dt_challenge_end", { reason: reason, answered: answered, score: score, time_s: endInfo.usedSec });
+    if (loggedIn) { revealAnswers(); showResult(); }   // registered: result straight away
+    else buildEnd();                                    // guest: end screen -> register popup
+  }
+
+  /* ---------- Daily Target button ----------
+     One main button per screen: on the guest end screen the main job is registration, so this is secondary;
+     on the result and answer slides (registered students) it is the main button. */
+  const hotHTML = (place, secondary) =>
+    '<p class="dt-cta-note">' + (/^question_/.test(place) ? "Want more? Today's free test has real JEE PYQs." : "Warmed up? Try today's real JEE PYQs.") + '</p>' +
+    '<a class="dt-btn ' + (secondary ? "dt-btn-2" : "dt-cta-main") + '" data-cta="daily_target" data-place="' + place + '" href="' + esc(CFG.dailyTargetUrl) + '">' +
+      'Attempt Today\'s Free Test</a>';
+  const lockSvg = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>';
+
+  function buildEnd() {
+    const e = endInfo, late = e.reason === "time_up";
+    const el = document.createElement("div");
+    el.className = "dt-end";
+    el.innerHTML =
+      '<div class="dt-end-ic' + (late ? " is-late" : "") + '" aria-hidden="true">' +
+        (late ? '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2 2M9 2h6"/></svg>'
+              : '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg>') +
+      '</div>' +
+      '<h4 class="dt-end-title" data-focus tabindex="-1">' + (late ? "Time's up!" : "Challenge complete!") + '</h4>' +
+      '<p class="dt-end-sub">' + (late
+        ? "You answered " + e.answered + " of " + QS.length + " questions in " + (CFG.durationSec || 30) + " seconds."
+        : "You answered all " + QS.length + " questions in " + e.usedSec + " seconds.") + '</p>' +
+      (loggedIn ? "" :
+        '<div class="dt-teaser" aria-hidden="true"><div><b>?/3</b><span>Score</span></div><div><b>??%</b><span>Rank</span></div><div><b>3</b><span>Solutions</span></div></div>') +
+      '<button type="button" class="dt-btn" data-dt="see-result">' + (loggedIn ? "See My Result" : lockSvg + "See My Result") + '</button>' +
+      hotHTML("end", true);
+    q$(el, "see-result").addEventListener("click", () => {
+      track("dt_result_click");
+      if (loggedIn) showResult(); else openModal("see_result");
+    });
+    bindCta(el);
+    addPane(el);
+    go(panes.length - 1, true);
+  }
+
+  /* ---------- result pane (registered students) ---------- */
+  let resultIdx = -1;
+  function showResult() {
+    if (resultIdx < 0) resultIdx = buildResult();
+    go(resultIdx, true);
+    requestAnimationFrame(() => panes[resultIdx].querySelectorAll(".dt-meter i").forEach((i) => { i.style.width = i.dataset.w + "%"; }));
+    track("dt_result_view", { score: endInfo.score });
+  }
+  function buildResult() {
+    const e = endInfo, table = CFG.rankByScore || [];
+    const speed = e.score ? Math.max(0, ((CFG.durationSec || 30) - e.usedSec) / (CFG.durationSec || 30)) : 0;
+    const beats = Math.min(99, Math.round((table[e.score] || 0) + speed * (CFG.speedBonus || 0)));
+    const accuracy = e.answered ? Math.round((e.score / e.answered) * 100) : 0;
+    const chevron = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>';
+
+    const links = QS.map((q, i) => {
+      const a = answers[i], ok = a && a.key === q.answer;
+      const mark = !a ? '<i class="dt-mark" title="Not answered">–</i>'
+                 : ok ? '<i class="dt-mark ok" title="Correct">✓</i>' : '<i class="dt-mark bad" title="Wrong">✗</i>';
+      return '<button type="button" class="dt-qlink" data-q="' + i + '">' + mark + '<span>View Question ' + (i + 1) + ' answer</span>' + chevron + '</button>';
+    }).join("");
+
+    const el = document.createElement("div");
+    el.innerHTML =
+      '<h4 class="dt-res-title" data-focus tabindex="-1">' + (e.reason === "time_up" ? "Time's up! Here's your result" : "Your result") + '</h4>' +
+      '<div class="dt-stats">' +
+        '<div class="dt-stat is-main"><b>' + e.score + '/' + QS.length + '</b><span>Score</span></div>' +
+        '<div class="dt-stat"><b>' + e.usedSec + 's</b><span>Time</span></div>' +
+        '<div class="dt-stat"><b>' + accuracy + '%</b><span>Accuracy</span></div>' +
+      '</div>' +
+      '<div class="dt-rank"><p>You did better than <b>' + beats + '%</b> of aspirants</p><div class="dt-meter"><i data-w="' + beats + '"></i></div></div>' +
+      '<p class="dt-block-title">Your answers</p><div class="dt-qlinks">' + links + '</div>' +
+      hotHTML("result");
+    el.querySelectorAll(".dt-qlink").forEach((b) => b.addEventListener("click", () => {
+      const i = +b.dataset.q;
+      go(i + 1, true);                                   // question panes sit right after the intro pane
+      track("dt_review_open", { q_index: i + 1 });
+    }));
+    bindCta(el);
+    return addPane(el);
+  }
+
+  /* ---------- after submitting (registered): question slides show answer, solution and the free test button ---------- */
+  function revealAnswers() {
+    QS.forEach((q, i) => {
+      const el = qEls[i], a = answers[i], ok = !!a && a.key === q.answer;
+      el.classList.add("is-review");
+      el.querySelectorAll(".dt-opt").forEach((b) => {
+        const k = b.dataset.key;
+        b.disabled = true;
+        b.classList.remove("is-picked");
+        if (k === q.answer) b.classList.add("is-correct");
+        else if (a && k === a.key) b.classList.add("is-wrong");
+      });
+      const note = el.querySelector(".dt-note");
+      if (note) note.remove();
+      const r = document.createElement("div");
+      r.className = "dt-review";
+      r.innerHTML =
+        '<p class="dt-verdict ' + (ok ? "ok" : "bad") + '">' +
+          (ok ? "Correct!" : (a ? "Incorrect. " : "Not answered. ") + "The answer is (" + q.answer + ")") + '</p>' +
+        '<button type="button" class="dt-sol-toggle" data-dt="sol-toggle" aria-expanded="false" aria-controls="dt-sol-' + i + '">' +
+          '<span data-dt="sol-label">View solution</span>' +
+          '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>' +
+        '</button>' +
+        '<div class="dt-sol" id="dt-sol-' + i + '" data-dt="solution" hidden>' + (q.solution || "") + '</div>' +
+        hotHTML("question_" + (i + 1)) +
+        '<button type="button" class="dt-back" data-dt="to-result">← Back to result</button>';
+      q$(r, "sol-toggle").addEventListener("click", function () {      // "View solution" dropdown
+        const sol = q$(r, "solution"), open = sol.hidden;
+        sol.hidden = !open;
+        this.setAttribute("aria-expanded", String(open));
+        q$(r, "sol-label").textContent = open ? "Hide solution" : "View solution";
+        fitHeight();
+        if (open) track("dt_solution_open", { q_index: i + 1 });
+      });
+      q$(r, "to-result").addEventListener("click", () => { go(resultIdx, true); track("dt_nav", { dir: "to_result", from: i + 1 }); });
+      bindCta(r);
+      el.appendChild(r);
+      typeset(r);
+    });
+  }
+
+  /* ---------- register popup ---------- */
+  let lastFocus = null;
+  function openModal(trigger) {
+    if (loggedIn || !modal.hidden) return;
+    modal.querySelector("[data-dt-modal-text]").textContent = endInfo && endInfo.answered
+      ? "You answered " + endInfo.answered + " of " + QS.length + " in " + endInfo.usedSec + " seconds! Create a free account to see how you did."
+      : "Create a free account to see how you did.";
+    lastFocus = document.activeElement;
+    modal.hidden = false;
+    document.documentElement.style.overflow = "hidden";
+    modal.querySelector("[data-dt-close]").focus();
+    track("dt_register_prompt", { action: "open", trigger: trigger });
+  }
+  function closeModal(how) {
+    if (modal.hidden) return;
+    modal.hidden = true;
+    document.documentElement.style.overflow = "";
+    if (lastFocus && lastFocus.focus) lastFocus.focus({ preventScroll: true });
+    track("dt_register_prompt", { action: "close", how: how });
+  }
+  modal.querySelector("[data-dt-close]").addEventListener("click", () => closeModal("x"));
+  modal.addEventListener("click", (e) => { if (e.target === modal) closeModal("backdrop"); });
+  document.addEventListener("keydown", (e) => {
+    if (modal.hidden) return;
+    if (e.key === "Escape") closeModal("esc");
+    if (e.key === "Tab") {
+      const f = modal.querySelectorAll("button, a[href]"), first = f[0], last = f[f.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    }
+  });
+
+  function bindCta(root) {
+    root.querySelectorAll("[data-cta]").forEach((a) =>
+      a.addEventListener("click", () => track("dt_cta_click", { cta: a.dataset.cta, place: a.dataset.place || "popup" })));
+  }
+  bindCta(card.querySelector('[data-dt="intro"]'));
+  bindCta(modal);
+
+  /* ---------- start ---------- */
+  go(0, false);
+  if ("IntersectionObserver" in window) {
+    new IntersectionObserver((entries, io) => {
+      if (entries[0].isIntersecting) { io.disconnect(); track("dt_impression"); }
+    }, { threshold: 0.5 }).observe(card);
+  }
+  window.addEventListener("load", () => { typeset(card); fitHeight(); });
+})();
+
+/* ---------- PREVIEW PAGE ONLY: Guest / Logged in switch and reset ---------- */
+(function () {
+  const on = location.hash === "#logged-in";
+  document.querySelectorAll("[data-preview-login]").forEach((b) => {
+    b.setAttribute("aria-pressed", String((b.dataset.previewLogin === "1") === on));
+    b.addEventListener("click", () => { location.hash = b.dataset.previewLogin === "1" ? "logged-in" : "guest"; location.reload(); });
+  });
+  const r = document.getElementById("dt-reset");
+  if (r) r.addEventListener("click", () => location.reload());
+})();
+
+</script>
+</body>
+</html>
